@@ -1,13 +1,68 @@
 [
     {
+        "date": "2026-03",
+        "type": "start",
+        "title": "Started Junior Software Engineer Role",
+        "organization": "SafeStreets",
+        "description": [
+            "Moved into software engineering after working in IT support and customer experience at SafeStreets.",
+            "Developed Python/TypeScript integrations and automated workflows to improve data processing and operational reliability.",
+            "Configured specialized AI agents and reusable workflows to streamline development processes, review changes, and improve quality assurance."
+        ]
+    },
+    {
+        "date": "2026-12",
+        "type": "end",
+        "title": "Completed Junior Software Engineer Role",
+        "organization": "SafeStreets",
+        "description": []
+    },
+    {
+        "date": "2025-07",
+        "type": "start",
+        "title": "Started IT Support Specialist Role",
+        "organization": "SafeStreets",
+        "description": [
+            "Transitioned from customer experience to IT support."
+        ]
+    },
+    {
+        "date": "2026-02",
+        "type": "end",
+        "title": "Completed IT Support Role",
+        "organization": "SafeStreets",
+        "description": []
+    },
+    {
         "date": "2025-04",
         "type": "start",
         "title": "Started Software Developer Role",
         "organization": "AgriGro West (contract)",
         "description": [
-            "Building and maintaining an agricultural ecommerce platform, including a React-based website and Flutter mobile application integrated with a Contentful CMS.",
-            "Focused on creating scalable components, improving API data handling, and enhancing cross-platform user experiences."
+            "Built and maintained a React storefront and Flutter mobile app backed by Contentful.",
+            "Created reusable components and improved API data handling."
         ]
+    },
+    {
+        "date": "2025-11",
+        "type": "end",
+        "title": "Completed Software Developer Contract",
+        "organization": "AgriGro West (contract)",
+        "description": []
+    },
+    {
+        "date": "2024-10",
+        "type": "start",
+        "title": "Started Customer Experience Agent Role",
+        "organization": "SafeStreets",
+        "description": []
+    },
+    {
+        "date": "2025-07",
+        "type": "end",
+        "title": "Completed Customer Experience Role",
+        "organization": "SafeStreets",
+        "description": []
     },
     {
         "date": "2024-04",
@@ -52,6 +107,13 @@
             "Led the design and development of ValleyMusicClub.com, a public-facing site for managing registration, event promotion, and payment coordination.",
             "Built the backend with PHP and MySQL, and styled the frontend with SCSS. Maintained regular communication with the client to align technical decisions with user needs."
         ]
+    },
+    {
+        "date": "2025-10",
+        "type": "end",
+        "title": "Completed Independent Web Dev Project",
+        "organization": "Valley Music Club (volunteer)",
+        "description": []
     },
     {
         "date": "2017-09",
