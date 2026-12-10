@@ -45,13 +45,17 @@ export default function Modal({
             transform transition-all duration-300 ease-in-out overflow-hidden
             ${isOpen ? "animate-slideUp" : "animate-slideDown"}`}
         >
-          {heroSrc && 
-            <Image 
-              src={heroSrc}
-              alt="Hero Image"
-              className="w-full"
-            />
-          }
+          {heroSrc && (
+            <div className="relative aspect-video w-full">
+              <Image
+                fill
+                src={heroSrc}
+                alt="Hero Image"
+                sizes="(max-width: 544px) calc(100vw - 2rem), 512px"
+                className="object-cover object-top"
+              />
+            </div>
+          )}
           <div className="p-4">
             <button
               onClick={onClose}

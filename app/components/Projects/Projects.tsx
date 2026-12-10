@@ -58,6 +58,8 @@ export default function Projects({
                         {currentProject.link && (
                             <PageLink 
                                 href={currentProject.link} 
+                                target="_blank"
+                                rel="noopener"
                                 theme="blue"
                                 button
                             >Visit Website</PageLink>
@@ -65,6 +67,8 @@ export default function Projects({
                         {currentProject.github && (
                             <PageLink 
                                 href={currentProject.github} 
+                                target="_blank"
+                                rel="noopener"
                                 theme="purple"
                                 button
                             >View GitHub Repo</PageLink>

@@ -1,4 +1,5 @@
-import Link, { LinkProps } from "next/link";
+import Link from "next/link";
+import type { ComponentProps } from "react";
 import clsx from "clsx";
 
 type LinkTheme = "yellow" | "blue" | "purple";
@@ -21,11 +22,9 @@ const colorThemes: Record<LinkTheme, { base: string; hover: string; text?: strin
   }
 };
 
-interface PageLinkProps extends LinkProps {
-    children?: React.ReactNode;
+interface PageLinkProps extends ComponentProps<typeof Link> {
     button?: boolean;
     theme?: LinkTheme;
-    className?: string;
 }
 
 export default function PageLink({
