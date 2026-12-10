@@ -1,5 +1,46 @@
 [
     {
+        "title": "Photo Pinboard",
+        "shortDescription": "Put your memories on the map. Add GPS coordinates and restore missing capture dates in your photo and video collection, with a local web app or portable Windows app. Photo Pinboard helps with files that have lost their location metadata, including photos whose estimated locations appear only in another photo service's interface. You supply the coordinates or capture date, and the app writes them into supported files.",
+        "link": "https://photo-pinboard.vercel.app/",
+        "github": "https://github.com/blissfulsaint/photo-pinboard",
+        "images": {
+            "thumbnailImg": {
+                "src": "/photo-pinboard.jpeg",
+                "alt": "Photo Pinboard Screenshot"
+            },
+            "cardLinkImg": {
+                "src": "/photo-pinboard.jpeg",
+                "alt": "Photo Pinboard Screenshot"
+            },
+            "displayImg": {
+                "src": "/photo-pinboard.jpeg",
+                "alt": "Photo Pinboard Screenshot"
+            }
+        },
+        "featured": true
+    },
+    {
+        "title": "BlissCards",
+        "shortDescription": "A simple Next.js app used for creating and studying flashcard decks, in similar fashion to something like Quizlet, all for free. It comes with the ability to export and import sets of cards, as well as change between a number of preset color themes.",
+        "link": "https://blisscards.vercel.app/",
+        "github": "https://github.com/blissfulsaint/blisscards",
+        "images": {
+            "thumbnailImg": {
+                "src": "/blisscards.jpeg",
+                "alt": "BlissCards Screenshot"
+            },
+            "cardLinkImg": {
+                "src": "/blisscards.jpeg",
+                "alt": "BlissCards Screenshot"
+            },
+            "displayImg": {
+                "src": "/blisscards.jpeg",
+                "alt": "BlissCards Screenshot"
+            }
+        }
+    },
+    {
         "title": "BlissKit-UI",
         "shortDescription": "A Next.js UI library featuring reusable, independently developed, and Tailwind CSS-compatible components by Brandon Lisonbee for streamlined and efficient web development.",
         "link": "https://blisskit-ui-storybook.vercel.app/",
@@ -59,8 +100,7 @@
                 "src": "/stylestage.png",
                 "alt": "Style Stage Screenshot"
             }
-        },
-        "featured": true
+        }
     },
     {
         "title": "Lyft Frontend",
